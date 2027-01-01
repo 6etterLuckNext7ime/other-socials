@@ -4,7 +4,7 @@
 
       tiktok : fimelabel
 
-alts : SFOTHchamp, Morethanjust
+alts : SFOTHchamp, Morethanjust3
 
    -·̩͙།† ͝ ︶ ͝ ⏝ ͝ ︶ ͝ †། ·̩͙
 
